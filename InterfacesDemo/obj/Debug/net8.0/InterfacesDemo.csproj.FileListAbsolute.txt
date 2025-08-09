@@ -1,0 +1,14 @@
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\bin\Debug\net8.0\InterfacesDemo.exe
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\bin\Debug\net8.0\InterfacesDemo.deps.json
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\bin\Debug\net8.0\InterfacesDemo.runtimeconfig.json
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\bin\Debug\net8.0\InterfacesDemo.dll
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\bin\Debug\net8.0\InterfacesDemo.pdb
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\InterfacesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\InterfacesDemo.AssemblyInfoInputs.cache
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\InterfacesDemo.AssemblyInfo.cs
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\InterfacesDemo.csproj.CoreCompileInputs.cache
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\InterfacesDemo.dll
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\refint\InterfacesDemo.dll
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\InterfacesDemo.pdb
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\InterfacesDemo.genruntimeconfig.cache
+C:\Users\hp\dcit318-assignment2-11012698\InterfacesDemo\obj\Debug\net8.0\ref\InterfacesDemo.dll
